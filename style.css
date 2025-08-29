@@ -1,0 +1,18 @@
+button{
+    border-radius: 5px;
+    width: 100px;
+    height: 40px;
+    margin: 5px;
+}
+
+#green{
+    background-color: rgb(16, 241, 16);
+}
+
+#red{
+    background-color: rgb(250, 37, 37);
+}
+
+#blue{
+    background-color: rgb(43, 43, 241);
+}
